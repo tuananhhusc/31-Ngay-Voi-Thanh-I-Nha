@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-parchment: #FAF7F2;
+  --color-parchment-dark: #F0EBE3;
+  --color-parchment-darker: #E5DDD0;
+  --color-text-primary: #2C2C2C;
+  --color-text-secondary: #5A5A5A;
+  --color-accent-navy: #1A1A1A;
+  --color-accent-navy-light: #2D2D2D;
+  --color-accent-gold: #C5992A;
+  --color-accent-gold-light: #DAB04D;
+  --color-accent-burgundy: #8B1A1A;
+  --color-border-light: #D4C5B2;
+  --color-border-medium: #BBA98F;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-parchment);
+  color: var(--color-text-primary);
+}
+
+::selection {
+  background-color: var(--color-accent-navy);
+  color: #fff;
+}
+
+/* Scrollbar styling for academic feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-parchment-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-medium);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent-navy);
+}
+

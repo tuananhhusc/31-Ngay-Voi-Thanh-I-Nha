@@ -1,0 +1,60 @@
+﻿import type { TocItem } from "./types";
+
+export const tocItems: TocItem[] = [
+  { id: "gioi-thieu", label: "Giới Thiệu Tổng Quan" },
+  { id: "phuong-phap", label: "Phương Pháp Luận" },
+  { id: "phu-luc-phuong-phap", label: "Phụ Lục Phương Pháp" },
+  {
+    id: "ngay-1-10",
+    label: "Phá Vỡ Nhận Thức Cũ",
+    children: [
+      { id: "ngay-1", label: "Ngày 1 - Kinh Dâng Hiến" },
+      { id: "ngay-2", label: "Ngày 2 - Chúa nơi điều bé nhỏ" },
+      { id: "ngay-3", label: "Ngày 3 - Phút Hồi Tâm" },
+      { id: "ngay-4", label: "Ngày 4 - Ranh giới thánh" },
+      { id: "ngay-5", label: "Ngày 5 - Ba rào cản tĩnh lặng" },
+      { id: "ngay-6", label: "Ngày 6 - Lòng biết ơn" },
+      { id: "ngay-7", label: "Ngày 7 - Lắng nghe tiếng Chúa" },
+      { id: "ngay-8", label: "Ngày 8 - To-Do thành Ta-Da" },
+      { id: "ngay-9", label: "Ngày 9 - Đôi mắt trẻ thơ" },
+      { id: "ngay-10", label: "Ngày 10 - Hoa mao lương" },
+    ],
+  },
+  {
+    id: "ngay-11-21",
+    label: "Phân Định & Cạm Bẫy Nội Tâm",
+    children: [
+      { id: "ngay-11", label: "Ngày 11 - Người hành hương" },
+      { id: "ngay-12", label: "Ngày 12 - Đồng lao cộng khổ" },
+      { id: "ngay-13", label: "Ngày 13 - Nhận ra Chúa" },
+      { id: "ngay-14", label: "Ngày 14 - Chiêm niệm I-Nhã" },
+      { id: "ngay-15", label: "Ngày 15 - Quyến luyến lệch lạc" },
+      { id: "ngay-16", label: "Ngày 16 - Tinh thần táo bạo" },
+      { id: "ngay-17", label: "Ngày 17 - Năm bước dọn mình" },
+      { id: "ngay-18", label: "Ngày 18 - Thiên thần ánh sáng" },
+      { id: "ngay-19", label: "Ngày 19 - Kinh Mân Côi" },
+      { id: "ngay-20", label: "Ngày 20 - Dám sống tự do" },
+      { id: "ngay-21", label: "Ngày 21 - Nhím ngủ đông" },
+    ],
+  },
+  {
+    id: "ngay-22-31",
+    label: "Sứ Mạng & Chiêm Niệm",
+    children: [
+      { id: "ngay-22", label: "Ngày 22 - Dám tách biệt" },
+      { id: "ngay-23", label: "Ngày 23 - Hành hương hy vọng" },
+      { id: "ngay-24", label: "Ngày 24 - Bối rối lành mạnh" },
+      { id: "ngay-25", label: "Ngày 25 - Dưới ánh sáng" },
+      { id: "ngay-26", label: "Ngày 26 - Thế giới bừng cháy" },
+      { id: "ngay-27", label: "Ngày 27 - Kiến tạo cái đẹp" },
+      { id: "ngay-28", label: "Ngày 28 - Ơn Quảng Đại" },
+      { id: "ngay-29", label: "Ngày 29 - Kết bạn cùng Chúa" },
+      { id: "ngay-30", label: "Ngày 30 - Ngũ quan cầu nguyện" },
+      { id: "ngay-31", label: "Ngày 31 - Thánh I-Nhã" },
+    ],
+  },
+  { id: "tam-ly", label: "Tác Động Tâm Lý Học" },
+  { id: "duc-ket", label: "Đúc Kết" },
+  { id: "nguon", label: "Nguồn Trích Dẫn" },
+];
+
